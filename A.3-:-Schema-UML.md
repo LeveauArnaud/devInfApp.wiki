@@ -1,0 +1,1 @@
+![UML SCHEMA](https://github.com/LeveauArnaud/devInfApp/blob/master/src/UML/UML-schema.jpg)
