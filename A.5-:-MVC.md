@@ -19,4 +19,4 @@ La vue transmet les actions utilisateurs au contrôleur qui va communiquer avec 
 
 ## Le contrôleur
 Il permet de faire le lien entre le modèle et la vue lorsque d'une action d'un utilisateur sur la vue.<br>
-De plus il aura pour rôle de contrôler les données.
+De plus il aura pour rôle de contrôler les données avant de les transmettre au modèle via le parttern Strategy.
