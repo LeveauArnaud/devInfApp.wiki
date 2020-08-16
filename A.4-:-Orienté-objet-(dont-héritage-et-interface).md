@@ -8,6 +8,10 @@ Au niveau du code l'héritage est représenté par le mot "extends".<br>
 Voici des exemples d'héritages dans l'application:
 -   Les deux Classes de la vue( MainView et ParamView ) héritent de la classe JFrame
 -   La Classe "Model" hérite de la Classe DefaultTableModel
+<br>
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage1.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage2.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage3.png)
 
 ## Le polymorphisme
 c'est le fait qu'une variable ou une méthode peuvent prendre plusieurs forme .
@@ -16,7 +20,7 @@ On surcharge une méthode via l'utilisation du mot "@overload" ou peut peut ré-
 Voici des exemples d'héritages dans l'application:
 -   Dans la Classe MainView avec la méthode "add()";
 -   Dans la Classe MouseClicked avec l'utilisation du mot "@override"
-
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/polymorphisme1.png)
 
 ## L'abstraction
 Une classe abstraite est quasiment identique à une classe normale sauf qu'elle ne peut pas être instanciée. Il s'agit d'une superclasse.
@@ -25,6 +29,9 @@ Voici des exemples de classes abstraites dans l'application:
 -   La Classe abstraite "DbCon" 
 -   La Classe abstraite "DbAction" qui hérite de la classe abstraite DbCon 
 Ces 2 classes abstraite ne peuvent pas être instanciés, elles contient des méthodes que vont hériter d'autres classes tel que BoutonAddClicked, BoutonUpdateClicked,...
+<br>
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction1.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction2.png)
 
 ## Les interfaces
 Une interface peut être vu comme un nouveau supertype, une super Classe abstraite, composée uniquement de méthodes avec le corps vide.
@@ -33,3 +40,6 @@ Voici des exemples d'utilisation d'interface dans l'application:
 -   BoutonAddClicked
 -   BoutonUpdateClicked
 -   BoutonUpdateClicked
+<br>
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/interface1.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/interface2.png)
