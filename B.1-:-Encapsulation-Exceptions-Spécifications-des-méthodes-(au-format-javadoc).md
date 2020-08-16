@@ -2,6 +2,7 @@
 L’encapsulation est une règle consistant à cacher les données internes d’un objet en ne permettant l’accès à ces données qu’à travers des appels de méthodes. <br>
 
 Cela permet de garantir l'intégrité de la classe.<br>
+
 On accède/modifier une variable d'instance via des accesseurs.<br>
 
 Voici des exemples d'exceptions dans l'application:<br>
@@ -14,7 +15,9 @@ Voici des exemples d'exceptions dans l'application:<br>
 ![exception1](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/exception1.png)
 ![exception2](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/exception2.png)
 # Spécifications des méthodes (au format javadoc)
-Une spécification est un contrat entre le programmeur d'une classe et l'utilisateur de celle-ci. L'utilisateur s'engage donc à utiliser la méthode en respectant le contrat.<br>
+Une spécification est un contrat entre le programmeur d'une classe et l'utilisateur de celle-ci. 
+L'utilisateur s'engage donc à utiliser la méthode en respectant le contrat.<br>
+
 On utilise le format javadoc dont voici quelques tags : <br>
 -    @param ==> pour défnir les paramètres
 -    @return ==> pour défnir le retour d'une méthode
