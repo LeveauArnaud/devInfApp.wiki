@@ -17,7 +17,10 @@ De plus les ArrayList sont rapides même avec de gros volume ! mais moins intér
 Il s"agit de collections qui utilisent le principe des couple clé-valeur.
 Point négatif, plus il y aura de données dans un Maps plus il sera lent et lourd du au clé pour chaque valeur. 
 
+## Dans l'application
+
 L'application utilise des collections de types List et plus particulièrement ArrayList.<br>
-L'ArrayList est utilisé pour stocker notre liste d'objet Scout récupéré sur la base de donnée.
+L'ArrayList est utilisé pour stocker notre liste d'objet "Scout" récupéré sur la base de donnée.
+
 
 
