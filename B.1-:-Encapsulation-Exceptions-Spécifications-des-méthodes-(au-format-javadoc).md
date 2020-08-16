@@ -26,12 +26,16 @@ On utilise le format javadoc dont voici quelques tags : <br>
 -    @version ==> pour défnir la version de la classe
 -    @see ==> pour défnir les référence à une autre méthode,classe,..
 <br>
+
 De plus il faut respecter certaines règles : <br>
+
 -    Phrases courtes
 -    Utiliser la 3eme personne
 -    Si besoin détailler le fonctionnement de la méthode
 -    Les tags @param et @return doivent être systématiquement indiqués (sauf méthodes sans paramètres ou méthodes void)
--    On peut structurer les phrases via des balises HTML
+-    On peut structurer les phrases via des balises HTML: 
+-        '<b>','<p>','<i>','<ul>'
+
 <br>
  Voici des exemples d'exceptions dans l'application:<br>
 
