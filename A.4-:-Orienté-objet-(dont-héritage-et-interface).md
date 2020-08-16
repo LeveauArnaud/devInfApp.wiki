@@ -10,7 +10,9 @@ Voici des exemples d'héritages dans l'application:
 -   La Classe "Model" hérite de la Classe DefaultTableModel
 <br>
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage1.png)<br>
+
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage2.png)<br>
+
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage3.png)
 
 ## Le polymorphisme
