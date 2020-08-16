@@ -16,5 +16,7 @@ Les deux ont leurs avantages et inconvénients : lorsque l'on teste en boite noi
 Pour effectuer ces tests unitaires , le framework JUnit est là.
 <br>
 
+***
+
 Dans le repo git sous le package test se trouve les classes tests de l'application.<br>
 Par exemple, le test "TestCrud" qui teste les action crud de l'application dans l'ordre suivant get(),add(),update(),delete().
