@@ -14,7 +14,7 @@ PROJET Dév. informatique avancé : application
 
 -    [B.1 : Encapsulation Exceptions Spécifications des méthodes (au format javadoc)](./B.1-:-Encapsulation-Exceptions-Spécifications-des-méthodes-(au-format-javadoc))
 -    [B.2 : Tests unitaires](./B.2-:-Tests-unitaires)
--    [B.3 : Utilisation de Git](./B.3 : Utilisation de Git)
+-    [B.3 : Utilisation de Git](./B.3-:-Utilisation-de-Git)
 -    [B.4 : Propreté du code](./B.4-:-Propreté-du-code)
 
 ***
