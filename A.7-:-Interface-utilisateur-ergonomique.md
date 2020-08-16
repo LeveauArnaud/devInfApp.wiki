@@ -20,5 +20,5 @@ Lors d'un click sur un bouton en dessous du formulaire :
 
 ## Fenêtre des paramètres
 ![userInterface](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/userInterfaceParam.png)
-Elle est composée d'un formulaire contentant 3 champs avec les informations de la base de données.
+Elle est composée d'un formulaire contentant 3 champs avec les informations de la base de données.<br>
 Celle-ci peuvent être modifiées et sauvegardée via le bouton connexion.
