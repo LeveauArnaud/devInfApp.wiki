@@ -1,6 +1,6 @@
 # Propreté du code
 Afin de vérifier la propreté du code de l'application.
-Des refactorings ont été réalisés et un outil analyseur de code à été utilisé ([https://pmd.github.io/](repo git du PMD) ).<br>
+Des refactorings ont été réalisés et un outil analyseur de code à été utilisé [https://pmd.github.io/](repo git du PMD) .<br>
 
 * Toutes les variables sont utilisées 
 * Utilisation du camelCase pour nommer les variables
