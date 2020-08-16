@@ -7,9 +7,11 @@ On y retrouve des objets List et des objet Maps.
 Elle sont considérés comme des tableaux extensibles à volonté.
 - LinkedList ou liste chainée est une liste ou chaque éléments est lié aux éléments qui l'entoure via des références sur ceux-ci.<br>
 Cela est intéressant pour une petite liste car la liste peut vite devenir lourde avec les références! et si il faut ajouter des données en milieu de liste.
+![LinkedList](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/linkedList.png)
 - ArrayList est un tableau extensible mais en plus il accepte tout type de données.<br>
 On peut facilement manipuler la liste et les données via les méthodes ( add(),get(),size(),... ).
 De plus les ArrayList sont rapides même avec de gros volume ! mais moins intéressant lorsqu'il faut ajouter des données en milieu de liste.
+![ArrayLIst](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/arrayList.png)
 
 ## Les Maps ( HashMap, TreeMap,... ) 
 Il s"agit de collections qui utilisent le principe des couple clé-valeur.
