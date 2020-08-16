@@ -9,8 +9,8 @@ Voici des exemples d'héritages dans l'application:
 -   Les deux Classes de la vue( MainView et ParamView ) héritent de la classe JFrame
 -   La Classe "Model" hérite de la Classe DefaultTableModel
 <br>
-![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage1.png)
-![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage2.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage1.png)<br>
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage2.png)<br>
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage3.png)
 
 ## Le polymorphisme
@@ -30,7 +30,7 @@ Voici des exemples de classes abstraites dans l'application:
 -   La Classe abstraite "DbAction" qui hérite de la classe abstraite DbCon 
 Ces 2 classes abstraite ne peuvent pas être instanciés, elles contient des méthodes que vont hériter d'autres classes tel que BoutonAddClicked, BoutonUpdateClicked,...
 <br>
-![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction1.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction1.png)<br>
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction2.png)
 
 ## Les interfaces
@@ -41,5 +41,5 @@ Voici des exemples d'utilisation d'interface dans l'application:
 -   BoutonUpdateClicked
 -   BoutonUpdateClicked
 <br>
-![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/interface1.png)
+![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/interface1.png)<br>
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/interface2.png)
