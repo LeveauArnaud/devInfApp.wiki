@@ -14,4 +14,5 @@ Les deux ont leurs avantages et inconvénients : lorsque l'on teste en boite noi
 <br>
 
 Pour effectuer ces tests unitaires , le framework JUnit est là.
+<br>
 Dans le repo git sous le package test se trouve les classes tests de l'application.
