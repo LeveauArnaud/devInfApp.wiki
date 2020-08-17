@@ -8,6 +8,8 @@ Elle peut être décomposée en 3 parties :
 - Sur la gauche on retrouve un tableau scrollable avec la liste des scouts.
 - Sur la droite un formulaire pour la modification,suppression,ajout d'un nouveau scout. En dessous de celui 4 boutons symbolisés par des images représentant leurs actions.
 
+Dans le tableau pour la colonne des cotisations, les cellules sont s'affichent en vert(1) ou rouge (0).
+
 Lors d'un click sur une ligne du tableau 2 actions se produisent : 
 - la ligne devient jaune 
 - les informations du scouts, s'affichent en détail dans les différents champs du formulaire situé à droite du tableau.
