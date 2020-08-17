@@ -5,7 +5,7 @@ Dans le cadre du cours de développement informatique orienté objet, une applic
 ### Objectif :
 Mettre en pratique nos connaissances en Java, SQL, GIT afin de créer une application fonctionnelle.
 ### Contraintes :
--       L’application doit exploiter de manière adéquate les concepts orientés-objet
+-       L’application doit exploiter de manière adéquate les concepts orientés-objets
 -       L’application doit présenter une interface graphique
 -       L’application doit respecter l’architecture MVC 
 -       Implémentation du code via GitHub.
