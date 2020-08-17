@@ -1,5 +1,5 @@
  #  Concepts orienté-objet
-La programmation orientée objet permet de représenter toutes les problématiques imaginables, un objet peut donc être représenté comme par Classe avec des caractéristiques ( artibuts ) et des fonctionnalités ( méthodes ). De cette manières avec une classe on peut instanciés une infinité d'objets définis par cette Classe.
+La programmation orientée objet permet de représenter toutes les problématiques imaginables, un objet peut donc être représenté comme par Classe avec des caractéristiques ( attributs ) et des fonctionnalités ( méthodes ). De cette manières avec une classe on peut instanciés une infinité d'objets définis par cette Classe.
 
 ## L'héritage
 l'héritage c'est le fait de spécialiser une classe, lui ajouter des caractéristiques/méthodes.
