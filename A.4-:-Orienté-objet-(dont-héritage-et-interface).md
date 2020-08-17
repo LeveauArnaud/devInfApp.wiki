@@ -17,7 +17,7 @@ Voici des exemples d'héritages dans l'application:
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/hertitage3.png)
 
 ## Le polymorphisme
-c'est le fait qu'une variable ou une méthode peuvent prendre plusieurs forme .
+c'est le fait qu'une variable ou une méthode peuvent prendre plusieurs formes .
 On surcharge une méthode via l'utilisation du mot "@overload" ou peut peut ré-écrire une methode via l'utilisation du mot "@override"
 -    ex : somme(int, int) vs somme(int, float) vs somme(int, int, int)
 Voici des exemples d'héritages dans l'application:
