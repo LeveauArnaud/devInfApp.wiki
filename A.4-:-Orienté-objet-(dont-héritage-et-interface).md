@@ -31,7 +31,7 @@ Elle est définie par l'ajout du mot "abstract".
 Voici des exemples de classes abstraites dans l'application:
 -   La Classe abstraite "DbCon" 
 -   La Classe abstraite "DbAction" qui hérite de la classe abstraite DbCon 
-Ces 2 classes abstraite ne peuvent pas être instanciés, elles contient des méthodes que vont hériter d'autres classes tel que BoutonAddClicked, BoutonUpdateClicked,...
+Ces 2 classes abstraites ne peuvent pas être instanciées, elles contiennent des méthodes que vont hériter d'autres classes telles que BoutonAddClicked, BoutonUpdateClicked,...
 <br>
 
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction1.png)<br>
@@ -39,8 +39,8 @@ Ces 2 classes abstraite ne peuvent pas être instanciés, elles contient des mé
 ![](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/abstraction2.png)
 
 ## Les interfaces
-Une interface peut être vu comme un nouveau supertype, une super Classe abstraite, composée uniquement de méthodes avec le corps vide.
-L'interface doit être définie par le mot "interface" à la place de "class" et elle est implémentée" dans une autre Classe via le mot "implements".
+Une interface peut être vue comme un nouveau supertype, une super Classe abstraite, composée uniquement de méthodes avec le corps vide.
+L'interface doit être définie par le mot "interface" à la place de "class" et elle est implémentée dans une autre Classe via le mot "implements".
 Voici des exemples d'utilisation d'interface dans l'application:
 -   BoutonAddClicked
 -   BoutonUpdateClicked
