@@ -5,7 +5,7 @@ MVC est un pattern architectural, c'est à dire qu'il dicte la structure global 
 Cette structure peut être décomposée en 3 parties : modèle, vue, contrôleur.
 
 ## Le modèle
-Il s'agit du coeur du programme,c'est ici que se trouve les données, la logique de l'application.
+Il s'agit du coeur du programme,c'est ici que se trouvent les données, la logique de l'application.
 
 ## La vue
 Il s'agit d'une "IHM" ( Interface Homme Machine ), c'est ce que l'utilisateur a sous les yeux pour interagir avec la machine.<br>
