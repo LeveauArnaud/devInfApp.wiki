@@ -18,7 +18,7 @@ Voici des exemples d'héritages dans l'application:
 
 ## Le polymorphisme
 c'est le fait qu'une variable ou une méthode peuvent prendre plusieurs formes .
-On surcharge une méthode via l'utilisation du mot "@overload" ou peut peut ré-écrire une methode via l'utilisation du mot "@override"
+On surcharge une méthode via l'utilisation du mot "@overload" ou on ré-écr une methode via l'utilisation du mot "@override"
 -    ex : somme(int, int) vs somme(int, float) vs somme(int, int, int)
 Voici des exemples d'héritages dans l'application:
 -   Dans la Classe MainView avec la méthode "add()";
