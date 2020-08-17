@@ -1,6 +1,9 @@
 PROJET Dév. informatique avancé : application
 
 ***
+Projet réalisé par Arnaud Leveau HE201562 dans le cadre du cours Dév. informatique avancé : application dispensé à [EPHEC](https://www.ephec.be/)
+
+***
 
 -    [A.1 : Descriptif du sujet](./A.1-:-Descriptif-du-sujet)<br>
 -    [A.2 : Cahier des charges](./A.2-:-Cahier-des-charges)
