@@ -3,14 +3,14 @@ L’encapsulation est une règle consistant à cacher les données internes d’
 
 Cela permet de garantir l'intégrité de la classe.<br>
 
-On accède/modifier une variable d'instance via des accesseurs.<br>
+On accède/modifie une variable d'instance via des accesseurs.<br>
 
 Voici des exemples d'exceptions dans l'application:<br>
 ![encapsulation1](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/encapsulation1.png)
 ![encapsulation2](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/encapsulation2.png)
 # Exceptions
 Une exception est une erreur se produisant dans un programme qui conduit le plus souvent à l'arrêt de celui-ci. <br>
-Pour gérer au mieux,cibller les exceptions on peut utiliser le bloc try{..}catch{...} ou déclarer à la JVM que la méthode est à risque via le mot clé "throws".<br>
+Pour gérer au mieux,cibler les exceptions on peut utiliser le bloc try{..}catch{...} ou déclarer à la JVM que la méthode est à risque via le mot clé "throws".<br>
 Voici des exemples d'exceptions dans l'application:<br>
 ![exception1](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/exception1.png)
 ![exception2](https://github.com/LeveauArnaud/devInfApp/blob/master/wikiImg/exception2.png)
