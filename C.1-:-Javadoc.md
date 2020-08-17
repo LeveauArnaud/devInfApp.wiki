@@ -1,7 +1,7 @@
 # Javadoc
 
 Javadoc, c'est avant tout un outil, développé par Sun Microsystems ( créateur du langage JAVA ) et par analogie il s'agit de la documentation générée par cet outil. Cet outil génère des pages HTML contenant la liste des classes, la liste des méthodes , la liste des variables, les commentaires,etc.<br>
-Les commentaires sont définie via les symboles : 
+Les commentaires sont définis via les symboles : 
 `/** * */`
 On utilise des tags dont voici ceux utilisés dans le code : <br>
 -    @param ==> pour défnir les paramètres
