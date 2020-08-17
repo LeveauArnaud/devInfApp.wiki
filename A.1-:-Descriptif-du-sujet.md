@@ -4,7 +4,7 @@ Le projet consiste en la création d'une application utilitaire à destination d
 Dans cette application ceux-ci auront la possibilité : 
 * de visualiser la liste des membres de l'unité 
 * d'ajouter un nouveau membre 
-* de modifier les informations d'un membres 
+* de modifier les informations d'un membre 
 * de supprimer un membre.
 <br>
 Les données des membres seront stockées dans une base de données.
