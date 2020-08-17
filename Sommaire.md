@@ -27,4 +27,4 @@ Projet réalisé par Arnaud Leveau HE201562 dans le cadre du cours Dév. informa
 
 ***
 
--    [D.1-2-3 : Conclusion](./D.1-2-3-:-Conclusion)
+-    [D.1-2-3 : Conclusions](./D.1-2-3-:-Conclusions)
