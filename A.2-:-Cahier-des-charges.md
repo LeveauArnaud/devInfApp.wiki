@@ -8,7 +8,7 @@ Mettre en pratique nos connaissances en Java, SQL, GIT afin de créer une applic
 -       L’application doit exploiter de manière adéquate les concepts orientés-objets
 -       L’application doit présenter une interface graphique
 -       L’application doit respecter l’architecture MVC 
--       Implémentation du code via GitHub.
+-       Implémentation du code via Git.
 -       L’application doit comporter au moins une Collection ou une Map 
 -       L’application doit comporter au moins un héritage
 -       L’application doit comporter au moins une interface
