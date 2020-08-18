@@ -2,7 +2,7 @@
 
 Je suis plutôt satisfait du projet réalisé et de l'application.
 Celle-ci correspond au cahier des charges.<br>
-Une document javadoc est disponible.<br>
+Une documentation javadoc est disponible.<br>
 Le code a été vérifié avec un outil de liting<br>
 L'application fonctionne et ne présente pas de bug.
 
